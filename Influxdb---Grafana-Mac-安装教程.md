@@ -2,6 +2,7 @@
 >brew update  
 >brew install influxdb
 >ln -sfv /usr/local/opt/influxdb/*.plist ~/Library/LaunchAgents
+
 >启动服务：
 >brew services start/stop influxdb
 
@@ -11,5 +12,4 @@
 >如果想从git安装最新版的grafana
     >>brew install --HEAD grafana/grafana/grafana
 >brew tap homebrew/services
-
 >brew services start/stop grafana
