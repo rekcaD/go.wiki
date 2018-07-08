@@ -1,6 +1,8 @@
 ### influxdb的安装
->brew update  
+>brew update 
+ 
 >brew install influxdb
+
 >ln -sfv /usr/local/opt/influxdb/*.plist ~/Library/LaunchAgents
 
 >启动服务：
