@@ -12,4 +12,5 @@ brew reinstall grafana
     brew install --HEAD grafana/grafana/grafana
 
 brew tap homebrew/services
+
 brew services start/stop grafana
