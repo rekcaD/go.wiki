@@ -16,6 +16,8 @@
 
 >如果想从git安装最新版的grafana
 
-    >>brew install --HEAD grafana/grafana/grafana
+>>brew install --HEAD grafana/grafana/grafana
+
 >brew tap homebrew/services
+
 >brew services start/stop grafana
